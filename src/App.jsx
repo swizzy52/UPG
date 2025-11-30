@@ -14,6 +14,7 @@ function App() {
       <News />
       <Section></Section>
       <Footer />
+      <main/>
     </div>
   );
 }
